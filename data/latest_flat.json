@@ -1,92 +1,27 @@
 [
   {
-    "id": "LK-8142",
-    "time_ut": 1795804200.0,
+    "id": "LK-8109",
+    "time_ut": 1796409000.0,
     "threat_level": "1"
   },
   {
-    "id": "LK-2103",
-    "time_ut": 1795804200.0,
+    "id": "LK-8112",
+    "time_ut": 1796409000.0,
+    "threat_level": "1"
+  },
+  {
+    "id": "LK-2115",
+    "time_ut": 1796409000.0,
     "threat_level": "1"
   },
   {
     "id": "LK-2118",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2134",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2136",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2139",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2151",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2154",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2157",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-9203",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-9206",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-9209",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-9215",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2302",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2306",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2309",
-    "time_ut": 1795804200.0,
+    "time_ut": 1796409000.0,
     "threat_level": "1"
   },
   {
     "id": "LK-2310",
-    "time_ut": 1795804200.0,
-    "threat_level": "1"
-  },
-  {
-    "id": "LK-2315",
-    "time_ut": 1795804200.0,
+    "time_ut": 1796409000.0,
     "threat_level": "1"
   }
 ]
