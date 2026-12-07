@@ -7,34 +7,43 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 ![Landslide Warning Map](landslide_warning_map.png)
 
-## Latest Warnings (2026-12-06)
+## Latest Warnings (2026-12-07)
 
 ### 🟡 Level 1 - "watch"
 
 #### `LK-81` Badulla
 
 - `LK-8115` Soranathota
-- `LK-8119` Lunugala
 
 #### `LK-21` Kandy
 
-- `LK-2124` Medadumbara
 - `LK-2127` Kundasale
 - `LK-2130` Gangawata Korale
 - `LK-2133` Harispattuwa
-- `LK-2136` Yatinuwara
+- `LK-2145` Pathahewaheta
+- `LK-2148` Deltota
+- `LK-2151` Udapalatha
+- `LK-2157` Pasbagekorale
 
 #### `LK-92` Kegalle
 
-- `LK-9206` Mawanella
+- `LK-9209` Aranayake
 
 #### `LK-61` Kurunegala
 
 - `LK-6127` Polpitigama
+- `LK-6163` Rideegama
 
 #### `LK-22` Matale
 
-- `LK-2224` Laggala
+- `LK-2221` Ambanganga
+
+#### `LK-23` Nuwara Eliya
+
+- `LK-2302` Kothmale West
+- `LK-2303` Kothmale East
+- `LK-2313` Thalawakele
+- `LK-2315` Ambagamuwa Korale
 
 ### 🟠 Level 2 - "alert"
 
@@ -43,21 +52,27 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 - `LK-8106` Rideemaliyadda
 - `LK-8109` Meegahakiula
 - `LK-8112` Kandeketiya
+- `LK-8119` Lunugala
 - `LK-8127` Uvaparanagama
 
 #### `LK-21` Kandy
 
+- `LK-2103` Tumpane
 - `LK-2109` Akurana
 - `LK-2112` Pathadumbara
-- `LK-2115` Panvila
-- `LK-2118` Ududumbara
 - `LK-2121` Minipe
-- `LK-2139` Udunuwara
+- `LK-2134` Hatharaliyadda
+- `LK-2136` Yatinuwara
+- `LK-2142` Doluwa
+- `LK-2154` Ganga Ihala Korale
+
+#### `LK-92` Kegalle
+
+- `LK-9206` Mawanella
 
 #### `LK-22` Matale
 
-- `LK-2230` Rattota
-- `LK-2233` Ukuwela
+- `LK-2224` Laggala
 
 #### `LK-23` Nuwara Eliya
 
@@ -65,6 +80,19 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 - `LK-2312` Nuwara Eliya
 
 ### 🛑 Level 3 - "evacuate"
+
+#### `LK-21` Kandy
+
+- `LK-2106` Poojapitiya
+- `LK-2115` Panvila
+- `LK-2118` Ududumbara
+- `LK-2124` Medadumbara
+- `LK-2139` Udunuwara
+
+#### `LK-22` Matale
+
+- `LK-2230` Rattota
+- `LK-2233` Ukuwela
 
 #### `LK-23` Nuwara Eliya
 
