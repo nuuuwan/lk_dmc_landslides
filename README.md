@@ -7,7 +7,7 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 ![Landslide Warning Map](landslide_warning_map.png)
 
-## Latest Warnings (2026-12-07)
+## Latest Warnings (2026-12-08)
 
 ### 🟡 Level 1 - "watch"
 
@@ -27,16 +27,12 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 #### `LK-92` Kegalle
 
+- `LK-9203` Rambukkana
 - `LK-9209` Aranayake
 
 #### `LK-61` Kurunegala
 
-- `LK-6127` Polpitigama
 - `LK-6163` Rideegama
-
-#### `LK-22` Matale
-
-- `LK-2221` Ambanganga
 
 #### `LK-23` Nuwara Eliya
 
@@ -70,8 +66,15 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 - `LK-9206` Mawanella
 
+#### `LK-61` Kurunegala
+
+- `LK-6127` Polpitigama
+- `LK-6130` Ibbagamuwa
+
 #### `LK-22` Matale
 
+- `LK-2209` Naula
+- `LK-2221` Ambanganga
 - `LK-2224` Laggala
 
 #### `LK-23` Nuwara Eliya
