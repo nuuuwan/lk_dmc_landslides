@@ -7,7 +7,7 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 ![Landslide Warning Map](landslide_warning_map.png)
 
-## Latest Warnings (2026-12-09)
+## Latest Warnings (2026-12-10)
 
 ### 🟡 Level 1 - "watch"
 
@@ -64,9 +64,9 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 - `LK-2106` Poojapitiya
 - `LK-2109` Akurana
 - `LK-2112` Pathadumbara
-- `LK-2121` Minipe
 - `LK-2134` Hatharaliyadda
 - `LK-2136` Yatinuwara
+- `LK-2139` Udunuwara
 - `LK-2142` Doluwa
 - `LK-2154` Ganga Ihala Korale
 
@@ -82,11 +82,8 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 #### `LK-22` Matale
 
+- `LK-2212` Pallepola
 - `LK-2215` Yatawatta
-
-#### `LK-23` Nuwara Eliya
-
-- `LK-2312` Nuwara Eliya
 
 ### 🛑 Level 3 - "evacuate"
 
@@ -94,13 +91,14 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 - `LK-2115` Panvila
 - `LK-2118` Ududumbara
+- `LK-2121` Minipe
 - `LK-2124` Medadumbara
-- `LK-2139` Udunuwara
 - `LK-2145` Pathahewaheta
 - `LK-2148` Deltota
 
 #### `LK-22` Matale
 
+- `LK-2209` Naula
 - `LK-2218` Matale
 - `LK-2221` Ambanganga
 - `LK-2224` Laggala
@@ -113,3 +111,4 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 - `LK-2307` Mathurata
 - `LK-2309` Walapane
 - `LK-2310` Nildandahinna
+- `LK-2312` Nuwara Eliya
