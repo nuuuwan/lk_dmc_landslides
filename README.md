@@ -7,14 +7,9 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 
 ![Landslide Warning Map](landslide_warning_map.png)
 
-## Latest Warnings (2026-12-14)
+## Latest Warnings (2026-12-15)
 
 ### 🟡 Level 1 - "watch"
-
-#### `LK-81` Badulla
-
-- `LK-8118` Passara
-- `LK-8119` Lunugala
 
 #### `LK-21` Kandy
 
@@ -25,21 +20,19 @@ From the [Disaster Management Centre](https://www.dmc.gov.lk/index.php?option=co
 - `LK-2145` Pathahewaheta
 - `LK-2148` Deltota
 
-#### `LK-22` Matale
+#### `LK-92` Kegalle
 
-- `LK-2209` Naula
-- `LK-2218` Matale
-- `LK-2221` Ambanganga
-- `LK-2224` Laggala
-- `LK-2230` Rattota
-- `LK-2233` Ukuwela
+- `LK-9203` Rambukkana
+- `LK-9218` Warakapola
+- `LK-9221` Ruwanwella
+- `LK-9230` Dehiowita
+- `LK-9233` Deraniyagala
 
-#### `LK-23` Nuwara Eliya
+#### `LK-91` Ratnapura
 
-- `LK-2306` Hanguranketa
-- `LK-2307` Mathurata
-- `LK-2309` Walapane
-- `LK-2310` Nildandahinna
+- `LK-9115` Imbulpe
+- `LK-9118` Balangoda
+- `LK-9119` Kalthota
 
 ### 🟠 Level 2 - "alert"
 
